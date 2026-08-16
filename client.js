@@ -72,6 +72,9 @@ window.__ModuleLoader__.load({
     };
 
     const CSS = `
+      /* Raise the whole DSH overlay layer above third-party fixed panels
+         (e.g. dsh-blue-whale's VS Code-style workbench at z-index 50). */
+      [class*="overlayLayer"] { z-index: 9999 !important; }
       @keyframes ocgo-pulse { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--dsw-alias-state-error-primary) 60%, transparent), 0 6px 24px rgba(24, 40, 120, .4); } 50% { box-shadow: 0 0 0 12px transparent, 0 6px 24px rgba(24, 40, 120, .4); } }
       .ocgo-ball { position: fixed; width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: rgb(21, 21, 23); cursor: grab; user-select: none; z-index: 101; border: 3px solid; background: linear-gradient(145deg, #ffffff, color-mix(in srgb, var(--dsw-alias-brand-primary) 10%, #ffffff)); transition: transform .15s ease, box-shadow .15s ease; touch-action: none; }
       .ocgo-ball:hover { transform: scale(1.08); }
