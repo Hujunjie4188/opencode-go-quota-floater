@@ -16,16 +16,10 @@ DeepSeek Harness web 插件：**OpenCode Go 额度监测**。
 ## 安装
 
 ```sh
-dsh plugin --profile web add github:<你的用户名>/dsh-ocgo-usage
+dsh plugin --profile web add dsh-ocgo-usage
 ```
 
-在 `$DSH_HOME/profiles/web/cordis.patch.yml` 添加插件行：
 
-```yaml
-- insert:
-    - id: ocgo-usage
-      name: 'dsh-ocgo-usage'
-```
 
 重启 `dsh web` 生效（静态插件，之后每次启动自动加载，无需手动触发）。
 
